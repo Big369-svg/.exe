@@ -1,0 +1,22 @@
+
+{
+  "name": "open-road-trucking",
+  "version": "1.0.0",
+  "description": "3D trucking simulator",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.openroad.trucking",
+    "productName": "Open Road Trucking",
+    "win": {
+      "target": "portable"
+    }
+  }
+}
